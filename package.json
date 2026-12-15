@@ -1,0 +1,23 @@
+{
+  "name": "pulsehook-monorepo",
+  "version": "1.0.0",
+  "description": "PulseHook — Real-time Webhook Ingestion & Dark-Mode Monitoring Dashboard",
+  "scripts": {
+    "start:backend": "cd backend && npm start",
+    "dev:backend": "cd backend && npm run dev",
+    "start:frontend": "cd frontend && npm run dev",
+    "build:frontend": "cd frontend && npm run build"
+  },
+  "keywords": [
+    "webhook",
+    "realtime",
+    "mern",
+    "socket.io",
+    "express",
+    "mongodb",
+    "react",
+    "tailwind"
+  ],
+  "author": "PulseHook Team",
+  "license": "MIT"
+}
